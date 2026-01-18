@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NeuroScan | Result</title>
+  <link rel="stylesheet" href="resultstyle.css">
+</head>
+
+<body>
+
+<div class="card">
+  <h1>NEUROSCAN</h1>
+  <p class="subtitle">Screening Result</p>
+
+  <div class="section">
+    <h3>Patient Details</h3>
+    <p><strong>Name:</strong> <span id="name"></span></p>
+    <p><strong>Age:</strong> <span id="age"></span></p>
+  </div>
+
+  <div class="section">
+    <h3>Screening Summary</h3>
+    <p><strong>Possible Condition:</strong> <span id="condition"></span></p>
+    <p><strong>Risk Level:</strong> <span id="level"></span></p>
+    <p><strong>Heart Beat:</strong> <span id="level"></span></p>
+  </div>
+
+  <p class="note">
+    ⚠ This is a screening tool, not a medical diagnosis.
+  </p>
+
+  <button onclick="location.href='front.html'">
+    Restart Screening
+  </button>
+</div>
+
+<script src="report.js"></script>
+</body>
+</html>

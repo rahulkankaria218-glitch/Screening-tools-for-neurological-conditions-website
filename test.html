@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NeuroScan | Reaction Test</title>
+  <link rel="stylesheet" href="teststyle.css">
+</head>
+
+<body>
+
+  <div class="card">
+    <h1>NEUROSCAN</h1>
+    <p class="subtitle">Test is starting!</p>
+
+    <p class="instruction">
+      Click the result button as soon as it turns green.
+    </p>
+
+    <p id="timer">Test is in progress: 10s</p>
+
+    <button id="testBtn">WAIT...</button>
+
+    <p id="result"></p>
+
+    <button id="nextBtn" disabled onclick="location.href='result.html'">
+      VIEW RESULT
+    </button>
+  </div>
+  <script src="test.js"></script>
+
+
+</body>
+</html>

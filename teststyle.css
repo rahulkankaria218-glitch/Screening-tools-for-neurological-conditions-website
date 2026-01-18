@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background-color: #f4f6f8;
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 400px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #555;
+}
+
+.instruction {
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+#testBtn {
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: gray;
+  color: white;
+}
+
+#nextBtn {
+  margin-top: 20px;
+  padding: 10px;
+  width: 100%;
+  color: white;
+  background-color:rgb(21, 21, 21) ;
+  border-radius: 8px;
+}
